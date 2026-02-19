@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Salman Khan Details</title>
+
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .title {
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        .title h1 {
+            margin-bottom: 5px;
+            color: #1f3a5f;
+            letter-spacing: 1px;
+        }
+
+        .title p {
+            margin-top: 0;
+            color: #666;
+            font-size: 15px;
+        }
+
+        .profile-box {
+            width: 75%;
+            margin: auto;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            padding: 25px;
+            display: flex;
+            gap: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border-radius: 6px;
+        }
+
+        .info {
+            width: 65%;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+            font-size: 15px;
+        }
+
+        td:first-child {
+            font-weight: bold;
+            color: #2c3e50;
+            width: 40%;
+        }
+
+        .image-box {
+            width: 35%;
+            text-align: center;
+        }
+
+        .image-box h3 {
+            margin-bottom: 10px;
+            color: #1f3a5f;
+        }
+
+        img {
+            width: 170px;
+            border: 2px solid #1f3a5f;
+            border-radius: 5px;
+            padding: 3px;
+        }
+
+        /* Mobile view */
+        @media (max-width: 768px) {
+            .profile-box {
+                flex-direction: column;
+                width: 90%;
+            }
+
+            .info, .image-box {
+                width: 100%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="title">
+        <h1>Salman Khan Profile</h1>
+        <p>BS Computer Science</p>
+    </div>
+
+    <div class="profile-box">
+
+        <div class="info">
+            <table>
+                <tr>
+                    <td>Registration No</td>
+                    <td>4975-FOC/BSCS/F23</td>
+                </tr>
+                <tr>
+                    <td>Name</td>
+                    <td>Salman Khan</td>
+                </tr>
+                <tr>
+                    <td>Mobile No</td>
+                    <td>0310-0996177</td>
+                </tr>
+                <tr>
+                    <td>CGPA</td>
+                    <td>3.16</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="image-box">
+            <h3>Recent Picture</h3>
+            <img src="Salman Khan.jpeg" alt="Student Image">
+        </div>
+
+    </div>
+
+</body>
+</html>
